@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FAF6EE">
+<title>요즘의 어른 05호 — 10분 라디오 (팟캐스트)</title>
+<meta name="description" content="지우와 민호의 2인 대화로 듣는 〈요즘의 어른〉 05호. 누르면 바로 재생됩니다. 링크를 누르면 로그인 없이 이 화면에서 바로 들을 수 있어요.">
+<link rel="canonical" href="https://nowadult.github.io/05/podcast/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="요즘의 어른">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://nowadult.github.io/05/podcast/">
+<meta property="og:title" content="요즘의 어른 05호 — 10분 라디오 (팟캐스트)">
+<meta property="og:description" content="지우와 민호의 2인 대화로 듣는 〈요즘의 어른〉 05호. 누르면 바로 재생됩니다.">
+<meta property="og:image" content="https://nowadult.github.io/05/assets/og_cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="요즘의 어른 05호 표지 — 애쓰지 않아도, 새해는 시작된다">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="요즘의 어른 05호 — 10분 라디오 (팟캐스트)">
+<meta name="twitter:description" content="지우와 민호의 2인 대화로 듣는 〈요즘의 어른〉 05호. 누르면 바로 재생됩니다.">
+<meta name="twitter:image" content="https://nowadult.github.io/05/assets/og_cover.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23182747'/%3E%3Ctext x='32' y='45' font-size='38' font-weight='900' text-anchor='middle' fill='%23FAF6EE' font-family='sans-serif'%3E어%3C/text%3E%3C/svg%3E">
+<style>
+@font-face{font-family:'Paperlogy';src:url('../assets/fonts/Paperlogy-4Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap;}
+@font-face{font-family:'Paperlogy';src:url('../assets/fonts/Paperlogy-5Medium.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap;}
+@font-face{font-family:'Paperlogy';src:url('../assets/fonts/Paperlogy-6SemiBold.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap;}
+@font-face{font-family:'Paperlogy';src:url('../assets/fonts/Paperlogy-7Bold.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap;}
+@font-face{font-family:'Paperlogy';src:url('../assets/fonts/Paperlogy-8ExtraBold.woff2') format('woff2');font-weight:800;font-style:normal;font-display:swap;}
+@font-face{font-family:'Paperlogy';src:url('../assets/fonts/Paperlogy-9Black.woff2') format('woff2');font-weight:900;font-style:normal;font-display:swap;}
+
+:root{
+  --bg:#FAF6EE; --paper:#FFFFFF; --navy:#182747; --coral:#D95B38; --coral-deep:#B2432A;
+  --mustard:#E8B030; --muted:#565B67; --line:#E4DAC6; --track:#DDD3BF;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{font-size:16px;-webkit-text-size-adjust:100%;}
+html,body{min-height:100%;}
+body{
+  min-height:100vh; min-height:100dvh;
+  background:var(--bg); color:var(--navy);
+  font-family:'Paperlogy','Pretendard',system-ui,-apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;
+  word-break:keep-all; overflow-wrap:break-word;
+  -webkit-font-smoothing:antialiased;
+  -webkit-tap-highlight-color:transparent;
+  padding:calc(env(safe-area-inset-top, 0px) + 1.5rem) 1.25rem calc(env(safe-area-inset-bottom, 0px) + 2rem);
+}
+.wrap{width:100%; max-width:27rem; margin:0 auto; display:flex; flex-direction:column; align-items:stretch;}
+
+.head{text-align:center;}
+.kicker{display:inline-block; font-weight:800; font-size:.86rem; letter-spacing:.1em; color:var(--coral-deep); padding-bottom:.5rem; border-bottom:2px solid var(--navy);}
+h1{margin-top:1rem; font-weight:900; font-size:2.1rem; line-height:1.16; letter-spacing:-.03em; color:var(--navy);}
+h1 .paren{display:block; margin-top:.25rem; font-weight:800; font-size:1.22rem; letter-spacing:-.01em; color:var(--muted);}
+
+.cover{margin-top:1.25rem; border-radius:1.1rem; overflow:hidden; border:1.5px solid var(--line); background:var(--paper); box-shadow:0 .45rem 1.1rem rgba(24,39,71,.10);}
+.cover img{display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:cover;}
+
+.meta{display:flex; flex-wrap:wrap; justify-content:center; gap:.5rem; margin-top:1rem;}
+.chip{display:inline-flex; align-items:center; min-height:2.35rem; padding:.3rem .9rem; border-radius:99px; background:#FFFFFF; border:1.5px solid var(--line); font-weight:700; font-size:1rem; color:var(--navy);}
+.chip.tone{background:#FBEFD9; border-color:#EFCB86;}
+
+.player{margin-top:1.15rem; background:var(--paper); border:1.5px solid var(--line); border-radius:1.25rem; padding:1.15rem 1.1rem 1.1rem; box-shadow:0 .45rem 1.1rem rgba(24,39,71,.08);}
+
+.times{display:flex; align-items:baseline; justify-content:space-between; gap:.5rem; margin-bottom:.25rem;}
+.time{font-weight:900; font-variant-numeric:tabular-nums; letter-spacing:-.01em; color:var(--navy); font-size:1.75rem; line-height:1.1;}
+.time.total{color:var(--muted); font-size:1.35rem; font-weight:800;}
+.time-cur small{display:inline-block; margin-right:.3rem; font-size:.82rem; font-weight:700; color:var(--muted); vertical-align:.18em;}
+
+.seek-wrap{padding:.55rem 0 .35rem;}
+#seek{-webkit-appearance:none; appearance:none; display:block; width:100%; height:14px; margin:0; border-radius:99px; outline:none; cursor:pointer;
+  background:linear-gradient(to right, var(--coral) 0%, var(--coral) var(--p,0%), var(--track) var(--p,0%), var(--track) 100%);}
+#seek::-webkit-slider-thumb{-webkit-appearance:none; appearance:none; width:2.3rem; height:2.3rem; border-radius:50%; background:var(--navy); border:4px solid var(--bg); box-shadow:0 2px 6px rgba(24,39,71,.4);}
+#seek::-moz-range-thumb{width:2.1rem; height:2.1rem; border-radius:50%; background:var(--navy); border:4px solid var(--bg); box-shadow:0 2px 6px rgba(24,39,71,.4);}
+#seek::-moz-range-track{height:14px; border-radius:99px; background:var(--track);}
+#seek::-moz-range-progress{height:14px; border-radius:99px; background:var(--coral);}
+#seek:focus-visible{outline:3px solid var(--mustard); outline-offset:6px;}
+
+.play-btn{
+  display:flex; align-items:center; justify-content:center; width:100%;
+  min-height:5rem; margin-top:.55rem; padding:.6rem 1rem;
+  background:var(--navy); color:var(--bg); border:0; border-radius:1.1rem; cursor:pointer;
+  font-family:inherit; font-weight:900; font-size:1.75rem; letter-spacing:-.01em;
+  box-shadow:0 .3rem 0 rgba(24,39,71,.22);
+  transition:transform .1s ease, background .15s ease, box-shadow .1s ease;
+  touch-action:manipulation;
+}
+.play-btn:active{transform:translateY(3px); box-shadow:0 .08rem 0 rgba(24,39,71,.22);}
+.play-btn.is-playing, .play-btn.is-playing:active{background:var(--coral); color:#FFF8EF; box-shadow:0 .3rem 0 rgba(178,67,42,.35);}
+.play-btn.is-playing:active{transform:translateY(3px); box-shadow:0 .08rem 0 rgba(178,67,42,.35);}
+.play-btn:focus-visible{outline:3px solid var(--mustard); outline-offset:3px;}
+
+.skip-row{display:grid; grid-template-columns:1fr 1fr; gap:.65rem; margin-top:.85rem;}
+.skip-btn{
+  display:flex; align-items:center; justify-content:center; min-height:3.9rem; padding:.4rem .5rem;
+  background:#FFFFFF; color:var(--navy); border:2px solid var(--navy); border-radius:1rem; cursor:pointer;
+  font-family:inherit; font-weight:800; font-size:1.12rem; letter-spacing:-.01em; white-space:nowrap;
+  transition:background .12s ease, transform .1s ease; touch-action:manipulation;
+}
+.skip-btn:active{background:#EFE7D8; transform:translateY(1px);}
+.skip-btn:focus-visible{outline:3px solid var(--mustard); outline-offset:2px;}
+
+.opt-row{display:flex; align-items:center; justify-content:space-between; gap:.7rem; margin-top:.85rem;}
+.rate-btn{
+  flex:0 0 auto; min-height:3rem; padding:.35rem 1rem; border-radius:99px; cursor:pointer;
+  background:#FBEFD9; color:var(--navy); border:2px solid #EFCB86;
+  font-family:inherit; font-weight:800; font-size:1.02rem; white-space:nowrap;
+  transition:background .12s ease;
+  touch-action:manipulation;
+}
+.rate-btn:active{background:#F6E2BC;}
+.rate-btn.is-fast{background:var(--mustard); border-color:var(--mustard);}
+.rate-btn:focus-visible{outline:3px solid var(--navy); outline-offset:2px;}
+.hint{margin-left:auto; text-align:right; font-weight:500; font-size:.92rem; line-height:1.4; color:var(--muted);}
+.hint.err{color:var(--coral-deep); font-weight:700;}
+
+.pdf-link{
+  display:flex; align-items:center; justify-content:center; gap:.35rem;
+  margin-top:1.15rem; min-height:3.9rem; padding:.6rem 1rem;
+  background:#FFFFFF; color:var(--navy); text-decoration:none;
+  border:2px solid var(--line); border-radius:1rem;
+  font-weight:800; font-size:1.22rem; letter-spacing:-.01em;
+  transition:background .12s ease;
+  touch-action:manipulation;
+}
+.pdf-link:active{background:#F3ECE0;}
+.pdf-link:focus-visible{outline:3px solid var(--mustard); outline-offset:2px;}
+
+.foot{margin-top:1.5rem; text-align:center; font-weight:600; font-size:.82rem; letter-spacing:.06em; color:var(--muted);}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="head">
+    <div class="kicker">요즘의 어른 · 05호</div>
+    <h1>10분 라디오 <span class="paren">(팟캐스트)</span></h1>
+  </header>
+
+  <figure class="cover">
+    <img src="cover.jpg" width="900" height="600" alt="요즘의 어른 05호 표지 — 애쓰지 않아도, 새해는 시작된다">
+  </figure>
+
+  <div class="meta">
+    <span class="chip">지우 · 민호 2인 대화</span>
+    <span class="chip tone">10분 25초</span>
+  </div>
+
+  <section class="player" aria-label="팟캐스트 오디오 플레이어">
+    <div class="times">
+      <div class="time time-cur" aria-live="off"><small>지금</small><span id="cur">0:00</span></div>
+      <div class="time total"><small style="font-size:.82rem;font-weight:700;color:var(--muted);margin-right:.3rem;">전체</small><span id="dur">10:25</span></div>
+    </div>
+
+    <div class="seek-wrap">
+      <input id="seek" type="range" min="0" max="625" step="1" value="0" aria-label="재생 위치 (초)">
+    </div>
+
+    <button id="play" class="play-btn" type="button" aria-pressed="false">▶ 재생</button>
+
+    <div class="skip-row">
+      <button id="back15" class="skip-btn" type="button">↺ 15초 전</button>
+      <button id="fwd15" class="skip-btn" type="button">15초 후 ↻</button>
+    </div>
+
+    <div class="opt-row">
+      <button id="rate" class="rate-btn" type="button" aria-label="재생 속도 바꾸기">배속 1.0x</button>
+      <p id="hint" class="hint">누르면 바로 재생됩니다</p>
+    </div>
+  </section>
+
+  <a class="pdf-link" href="https://nowadult.github.io/05/yojeum_adult_05.pdf" target="_blank" rel="noopener noreferrer">전문 PDF 보기 →</a>
+
+  <p class="foot">요즘의 어른 · ISSUE 05 · NEW YEAR EDITION</p>
+
+  <audio id="audio" src="podcast.mp3" preload="metadata"></audio>
+</main>
+
+<script>
+(function () {
+  var audio = document.getElementById('audio');
+  var playBtn = document.getElementById('play');
+  var backBtn = document.getElementById('back15');
+  var fwdBtn = document.getElementById('fwd15');
+  var rateBtn = document.getElementById('rate');
+  var seek = document.getElementById('seek');
+  var curEl = document.getElementById('cur');
+  var durEl = document.getElementById('dur');
+  var hint = document.getElementById('hint');
+  var FALLBACK = 625;              /* 10분 25초 — 메타데이터 전 임시값 */
+  var RATES = [1.0, 1.2];
+  var rateIdx = 0;
+  var dragging = false;
+
+  function fmt(sec) {
+    sec = Math.max(0, Math.floor(sec || 0));
+    var m = Math.floor(sec / 60), s = sec % 60;
+    return m + ':' + (s < 10 ? '0' + s : s);
+  }
+  function total() {
+    return (isFinite(audio.duration) && audio.duration > 0) ? audio.duration : FALLBACK;
+  }
+  function paintProgress() {
+    var p = Math.max(0, Math.min(1, (audio.currentTime || 0) / total()));
+    seek.style.setProperty('--p', (p * 100).toFixed(2) + '%');
+    if (!dragging) seek.value = Math.floor(audio.currentTime || 0);
+  }
+
+  function syncMeta() {
+    var d = total();
+    seek.max = Math.floor(d);
+    durEl.textContent = fmt(d);
+    paintProgress();
+  }
+  audio.addEventListener('loadedmetadata', syncMeta);
+  audio.addEventListener('durationchange', syncMeta);
+
+  audio.addEventListener('timeupdate', function () {
+    curEl.textContent = fmt(audio.currentTime);
+    paintProgress();
+  });
+
+  audio.addEventListener('play', function () {
+    playBtn.textContent = '❚❚ 일시정지';
+    playBtn.classList.add('is-playing');
+    playBtn.setAttribute('aria-pressed', 'true');
+    hint.textContent = '지금 듣고 있어요';
+    hint.classList.remove('err');
+  });
+  audio.addEventListener('pause', function () {
+    playBtn.textContent = '▶ 재생';
+    playBtn.classList.remove('is-playing');
+    playBtn.setAttribute('aria-pressed', 'false');
+    if (!audio.ended && audio.currentTime > 0) hint.textContent = '여기서 멈췄어요 · 다시 누르면 이어서 재생';
+  });
+  audio.addEventListener('ended', function () {
+    playBtn.textContent = '▶ 처음부터 다시 듣기';
+    playBtn.classList.remove('is-playing');
+    playBtn.setAttribute('aria-pressed', 'false');
+    hint.textContent = '끝까지 다 들으셨어요';
+  });
+  audio.addEventListener('error', function () {
+    hint.textContent = '소리를 불러오지 못했어요. 잠시 뒤 다시 눌러 주세요';
+    hint.classList.add('err');
+  });
+
+  playBtn.addEventListener('click', function () {
+    if (audio.ended) { try { audio.currentTime = 0; } catch (e) {} }
+    if (audio.paused) {
+      var pr = audio.play();
+      if (pr && pr.catch) {
+        pr.catch(function () {
+          hint.textContent = '재생을 시작하지 못했어요. 다시 한 번 눌러 주세요';
+          hint.classList.add('err');
+        });
+      }
+    } else {
+      audio.pause();
+    }
+  });
+
+  function jump(delta) {
+    var t = Math.max(0, Math.min(total(), (audio.currentTime || 0) + delta));
+    try { audio.currentTime = t; } catch (e) {}
+    curEl.textContent = fmt(t);
+    paintProgress();
+  }
+  backBtn.addEventListener('click', function () { jump(-15); });
+  fwdBtn.addEventListener('click', function () { jump(15); });
+
+  seek.addEventListener('input', function () {
+    dragging = true;
+    curEl.textContent = fmt(seek.value);
+    var p = Math.max(0, Math.min(1, seek.value / total()));
+    seek.style.setProperty('--p', (p * 100).toFixed(2) + '%');
+  });
+  function commitSeek() {
+    if (!dragging) return;
+    dragging = false;
+    var t = Number(seek.value);
+    try { audio.currentTime = t; } catch (e) {}
+    curEl.textContent = fmt(t);
+  }
+  seek.addEventListener('change', commitSeek);
+  seek.addEventListener('pointerup', commitSeek);
+  seek.addEventListener('touchend', commitSeek);
+
+  rateBtn.addEventListener('click', function () {
+    rateIdx = (rateIdx + 1) % RATES.length;
+    var r = RATES[rateIdx];
+    audio.playbackRate = r;
+    if (audio.preservesPitch !== undefined) audio.preservesPitch = true;
+    rateBtn.textContent = '배속 ' + r.toFixed(1) + 'x';
+    rateBtn.classList.toggle('is-fast', r !== 1.0);
+    rateBtn.setAttribute('aria-pressed', String(r !== 1.0));
+  });
+
+  /* 잠금 화면 · 알림창에서도 제목과 이동 버튼이 보이도록 */
+  if ('mediaSession' in navigator) {
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: '요즘의 어른 05호 — 10분 라디오',
+        artist: '지우 · 민호',
+        album: '요즘의 어른',
+        artwork: [{ src: new URL('cover.jpg', location.href).href, sizes: '900x600', type: 'image/jpeg' }]
+      });
+      navigator.mediaSession.setActionHandler('seekbackward', function () { jump(-15); });
+      navigator.mediaSession.setActionHandler('seekforward', function () { jump(15); });
+    } catch (e) {}
+  }
+
+  curEl.textContent = fmt(0);
+  syncMeta();
+})();
+</script>
+</body>
+</html>

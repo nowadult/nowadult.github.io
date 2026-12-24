@@ -1,26 +1,27 @@
 <!DOCTYPE html>
-<html lang="ko" data-wide>
+<html lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#FAF6EE">
 <title>요즘의 어른 · 04호 — 죽음, 기록, 장 건강, 그리고 미술관</title>
-<meta name="description" content="〈요즘의 어른〉 04호. 내 속도로 챙기는 건강·지혜·취향. 어떻게 죽을 것인가, 연필로 쓰기, 장-뇌 축, 그리고 예술 감상 치유. 카드 5장을 밀어서 넘겨 보세요.">
+<meta name="description" content="내 속도로 챙기는 건강·지혜·취향. 바로 열어 보시면 전문 PDF와 10분 라디오(팟캐스트)까지 함께 만나실 수 있어요. 글자가 작으면 두 손가락을 펼쳐 확대해 보세요.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="요즘의 어른">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:url" content="https://nowadult.github.io/">
 <meta property="og:title" content="요즘의 어른 · 04호 — 죽음, 기록, 장 건강, 그리고 미술관">
-<meta property="og:description" content="내 속도로 챙기는 건강·지혜·취향. 카드 5장을 왼쪽으로 밀어 넘겨 보고, 전문 PDF와 10분 팟캐스트도 바로 들어 보세요.">
+<meta property="og:description" content="내 속도로 챙기는 건강·지혜·취향. 바로 열어 보시면 전문 PDF와 10분 라디오(팟캐스트)까지 함께 만나실 수 있어요. 글자가 작으면 두 손가락을 펼쳐 확대해 보세요.">
 <meta property="og:image" content="https://nowadult.github.io/assets/og_cover.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="요즘의 어른 04호 표지 — 죽음, 기록, 장 건강, 그리고 미술관">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="요즘의 어른 · 04호 — 죽음, 기록, 장 건강, 그리고 미술관">
-<meta name="twitter:description" content="내 속도로 챙기는 건강·지혜·취향. 카드 5장을 밀어서 넘겨 보세요.">
+<meta name="twitter:description" content="내 속도로 챙기는 건강·지혜·취향. 바로 열어 보시면 전문 PDF와 10분 라디오(팟캐스트)까지 함께 만나실 수 있어요. 글자가 작으면 두 손가락을 펼쳐 확대해 보세요.">
 <meta name="twitter:image" content="https://nowadult.github.io/assets/og_cover.jpg">
+<meta http-equiv="refresh" content="0; url=https://drive.google.com/file/d/1pGxTbwA30jks0GpQCEj8maVPSp-pEanQ/view?usp=drivesdk">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23182747'/%3E%3Ctext x='32' y='45' font-size='38' font-weight='900' text-anchor='middle' fill='%23FAF6EE' font-family='sans-serif'%3E어%3C/text%3E%3C/svg%3E">
 <style>
 @font-face{font-family:'Paperlogy';src:url('assets/fonts/Paperlogy-4Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap;}
@@ -31,373 +32,60 @@
 @font-face{font-family:'Paperlogy';src:url('assets/fonts/Paperlogy-9Black.woff2') format('woff2');font-weight:900;font-style:normal;font-display:swap;}
 
 :root{
-  --bg:#FAF6EE; --page:#EFE6D4; --white:#FFFFFF; --sand:#F3ECE0;
-  --navy:#182747; --coral:#D95B38; --coral-deep:#B2432A; --coral-tint:#FAE8DF;
-  --mustard:#E8B030; --ink:#1A1D24; --muted:#565B67; --line:#E4DAC6;
+  --bg:#FAF6EE; --navy:#182747; --coral:#D95B38; --coral-deep:#B2432A; --mustard:#E8B030; --muted:#565B67; --line:#E4DAC6;
 }
 *{box-sizing:border-box;margin:0;padding:0;}
-html{font-size:16px;font-size:clamp(12.5px, min(4.1vw, 2.05vh), 17.5px);-webkit-text-size-adjust:100%;}
-html,body{height:100%;}
+html{font-size:16px;-webkit-text-size-adjust:100%;}
+html,body{min-height:100%;}
 body{
-  background:var(--page); color:var(--ink);
+  min-height:100vh; min-height:100dvh;
+  background:var(--bg); color:var(--navy);
   font-family:'Paperlogy','Pretendard',system-ui,-apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;
   word-break:keep-all; overflow-wrap:break-word;
-  -webkit-font-smoothing:antialiased; font-feature-settings:'ss01';
-  display:flex; justify-content:center;
+  -webkit-font-smoothing:antialiased;
+  display:flex; align-items:center; justify-content:center;
+  padding:2rem 1.35rem calc(env(safe-area-inset-bottom, 0px) + 2rem);
 }
-button{font-family:inherit;}
-
-.app{position:relative; width:100%; max-width:27rem; height:100vh; height:100dvh; display:flex; flex-direction:column; overflow:hidden; background:var(--page);}
-@media (min-width:640px){
-  body{align-items:center; padding:1.4rem 0;}
-  .app{height:min(calc(100dvh - 2.8rem), 56rem); border-radius:2.2rem; box-shadow:0 1.6rem 3.8rem rgba(24,39,71,.22), 0 0 0 1px rgba(24,39,71,.06);}
-}
-
-/* ---------- header ---------- */
-.hdr{flex:none; display:flex; align-items:center; justify-content:space-between; gap:.6rem; padding:calc(env(safe-area-inset-top, 0px) + .75rem) 1.2rem .5rem;}
-.hdr-title{font-weight:800; font-size:1rem; color:var(--navy); letter-spacing:.005em; white-space:nowrap;}
-.hdr-title .sep{color:var(--coral); margin:0 .1em;}
-.hdr-title .no{color:var(--navy);}
-.hdr-count{font-weight:800; font-size:1rem; color:var(--navy); letter-spacing:.05em; white-space:nowrap; font-variant-numeric:tabular-nums;}
-.hdr-count #cur{color:var(--coral-deep);}
-.hdr-count .tot{color:var(--muted); font-weight:700;}
-
-/* ---------- carousel ---------- */
-.stage{flex:1 1 auto; min-height:0; min-width:0; display:flex;}
-.track{
-  display:flex; width:100%; height:100%;
-  overflow-x:auto; overflow-y:hidden;
-  scroll-snap-type:x mandatory; -webkit-overflow-scrolling:touch;
-  overscroll-behavior-x:contain; scrollbar-width:none; touch-action:pan-x pan-y;
-}
-.track::-webkit-scrollbar{display:none;}
-.slide{flex:0 0 100%; width:100%; height:100%; scroll-snap-align:start; scroll-snap-stop:always; padding:.1rem .95rem .15rem; display:flex;}
-
-.card{
-  width:100%; height:100%; background:var(--bg);
-  border:1.5px solid var(--line); border-radius:1.55rem;
-  box-shadow:0 .55rem 1.5rem rgba(24,39,71,.08);
-  padding:1rem 1.15rem 1.05rem; position:relative; overflow:hidden;
-  display:flex; flex-direction:column; justify-content:space-between;
-}
-
-/* ---------- footer nav ---------- */
-.nav{flex:none; display:flex; align-items:center; justify-content:space-between; gap:.4rem; padding:.3rem 1.05rem calc(env(safe-area-inset-bottom, 0px) + .85rem);}
-.nav-btn{
-  flex:none; width:3.5rem; height:3.5rem; border-radius:50%; border:0;
-  background:var(--navy); color:#FAF6EE; display:flex; align-items:center; justify-content:center;
-  cursor:pointer; -webkit-tap-highlight-color:transparent;
-  transition:transform .12s ease, opacity .2s ease; box-shadow:0 .2rem .55rem rgba(24,39,71,.18);
-}
-.nav-btn svg{width:1.55rem; height:1.55rem; fill:none; stroke:currentColor; stroke-width:2.8; stroke-linecap:round; stroke-linejoin:round;}
-.nav-btn:active{transform:scale(.93);}
-.nav-btn:disabled{opacity:.26; box-shadow:none; cursor:default;}
-.nav-btn:focus-visible{outline:3px solid var(--mustard); outline-offset:2px;}
-.dots{display:flex; align-items:center; justify-content:center; flex:1 1 auto; min-width:0;}
-.dot-i{width:2.3rem; height:2.75rem; border:0; background:transparent; padding:0; display:flex; align-items:center; justify-content:center; cursor:pointer; -webkit-tap-highlight-color:transparent;}
-.dot-v{display:block; width:.58rem; height:.58rem; border-radius:99px; background:#C7B99E; transition:width .25s ease, background .25s ease;}
-.dot-i[aria-current="true"] .dot-v{width:1.45rem; background:var(--coral);}
-.dot-i:focus-visible{outline:3px solid var(--mustard); outline-offset:-5px; border-radius:.5rem;}
-
-/* ---------- shared card parts ---------- */
-.img-frame{border-radius:.85rem; overflow:hidden; border:1.5px solid var(--line); background:var(--sand);}
-.img-frame img{display:block; width:100%; height:100%; object-fit:cover;}
-.card-top{display:flex; align-items:center; gap:.55rem; padding-bottom:.5rem; border-bottom:1.5px solid var(--navy); flex:none; min-width:0;}
-.pill{display:inline-block; background:var(--coral); color:#FFF8F0; font-weight:800; font-size:.74rem; letter-spacing:.05em; padding:.2rem .55rem .22rem; border-radius:.4rem; line-height:1.2; white-space:nowrap; flex:none;}
-.top-title{font-weight:700; font-size:.92rem; color:var(--navy); letter-spacing:-.01em; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; min-width:0;}
-.book-title{margin-top:.9rem; font-weight:900; font-size:2.05rem; line-height:1.12; letter-spacing:-.035em; color:var(--navy); flex:none;}
-.art-title{margin-top:.8rem; font-weight:900; font-size:1.52rem; line-height:1.22; letter-spacing:-.03em; color:var(--navy); flex:none;}
-.meta{margin-top:.25rem; font-weight:500; font-size:.85rem; line-height:1.4; color:var(--muted); flex:none;}
-.callout{margin-top:.9rem; background:var(--navy); color:var(--bg); border-radius:.9rem; padding:.72rem .9rem .82rem; flex:none;}
-.co-label{display:flex; align-items:center; gap:.4rem; font-weight:800; font-size:.72rem; letter-spacing:.12em; color:var(--mustard); margin-bottom:.25rem; line-height:1.2;}
-.co-label::before{content:""; width:.9rem; height:.18rem; border-radius:99px; background:var(--mustard); flex:none;}
-.co-text{font-weight:800; font-size:1.36rem; line-height:1.3; letter-spacing:-.025em; color:#FAF6EE;}
-.co-text em{font-style:normal; color:var(--mustard);}
-.sum-label{margin-top:.85rem; font-weight:800; font-size:.76rem; letter-spacing:.09em; color:var(--coral-deep); margin-bottom:.3rem; line-height:1.2;}
-.sum-row{display:flex; align-items:flex-start; gap:.5rem;}
-.sum-row + .sum-row{margin-top:.42rem;}
-.sum-num{flex:none; width:1.5rem; height:1.5rem; border-radius:50%; background:var(--navy); color:var(--bg); font-weight:800; font-size:.8rem; display:flex; align-items:center; justify-content:center; line-height:1; margin-top:.1rem;}
-.sum-row + .sum-row .sum-num{background:var(--coral); color:#FFF8F0;}
-.sum-text{font-weight:600; font-size:1.04rem; line-height:1.38; letter-spacing:-.015em; color:var(--ink);}
-.p-row{display:flex; align-items:center; gap:.55rem; background:var(--white); border:1.5px solid var(--line); border-radius:.7rem; padding:.42rem .65rem .42rem .6rem;}
-.p-row + .p-row{margin-top:.4rem;}
-.p-num{flex:none; width:1.55rem; height:1.55rem; border-radius:50%; background:var(--navy); color:var(--bg); font-weight:800; font-size:.85rem; display:flex; align-items:center; justify-content:center; line-height:1;}
-.p-row + .p-row .p-num{background:var(--coral); color:#FFF8F0;}
-.p-body{min-width:0;}
-.p-title{font-weight:800; font-size:1.02rem; line-height:1.25; color:var(--navy); letter-spacing:-.015em;}
-.p-desc{font-weight:400; font-size:.87rem; line-height:1.35; color:#3B3F4A;}
-
-/* ---------- card 01 · cover ---------- */
-.cov-band{display:flex; align-items:center; justify-content:space-between; gap:.5rem; font-weight:700; font-size:.68rem; letter-spacing:.09em; color:var(--navy); padding-bottom:.45rem; border-bottom:2px solid var(--navy); position:relative; flex:none; white-space:nowrap;}
-.cov-band::after{content:""; position:absolute; left:0; right:0; bottom:-.34rem; height:1px; background:var(--navy);}
-.cov-band .mid{color:var(--coral); margin:0 .25rem;}
-.mast{margin-top:1.05rem; font-weight:900; font-size:3.3rem; line-height:.98; letter-spacing:-.055em; color:var(--navy); white-space:nowrap; flex:none;}
-.tagline{display:flex; align-items:center; gap:.5rem; margin-top:.4rem; font-weight:700; font-size:1rem; letter-spacing:-.005em; color:var(--navy); flex:none;}
-.tl-bar{width:1.3rem; height:.3rem; border-radius:99px; background:var(--mustard); flex:none;}
-.cov-img{margin-top:.9rem; flex:1 1 auto; min-height:8.5rem; max-height:15.5rem;}
-.cov-kicker{margin-top:1rem; font-weight:800; font-size:.8rem; letter-spacing:.12em; color:var(--coral-deep); flex:none;}
-.cov-line{margin-top:.3rem; font-weight:900; font-size:1.95rem; line-height:1.2; letter-spacing:-.035em; color:var(--navy); flex:none;}
-.cov-line em{font-style:normal; color:var(--coral);}
-.swipe-hint{padding-top:.3rem; display:flex; align-items:center; justify-content:center; gap:.35rem; font-weight:600; font-size:.8rem; color:var(--muted); flex:none;}
-.swipe-hint .arr{display:inline-block; color:var(--coral); font-weight:800; animation:nudge 1.6s ease-in-out infinite;}
-@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(.32rem)}}
-@media (prefers-reduced-motion:reduce){.swipe-hint .arr{animation:none;}}
-
-/* ---------- inner card image frames ---------- */
-.card .img-frame{margin-top:.85rem; flex:1 1 auto; min-height:6.5rem; max-height:15.5rem;}
-.card-gut .img-frame{max-height:13.5rem;}
-
-/* ---------- card 05 · pdf button ---------- */
+.wrap{width:100%; max-width:26rem; text-align:center;}
+.kicker{display:inline-block; font-weight:800; font-size:.78rem; letter-spacing:.14em; color:var(--coral-deep); padding-bottom:.55rem; border-bottom:2px solid var(--navy);}
+h1{margin-top:1.35rem; font-weight:900; font-size:2.35rem; line-height:1.14; letter-spacing:-.04em; color:var(--navy);}
+.sub{margin-top:.7rem; font-weight:600; font-size:1.08rem; line-height:1.4; color:var(--muted);}
 .pdf-btn{
-  margin-top:.95rem; flex:none; display:flex; align-items:center; justify-content:center; gap:.45rem;
-  min-height:3.5rem; padding:.55rem 1rem; background:var(--navy); color:#FAF6EE; text-decoration:none;
-  font-weight:800; font-size:1.2rem; letter-spacing:-.01em; border-radius:.95rem;
-  box-shadow:0 .28rem 0 rgba(24,39,71,.22); -webkit-tap-highlight-color:transparent;
+  display:flex; align-items:center; justify-content:center; gap:.45rem;
+  margin-top:2.2rem; min-height:4.1rem; padding:.75rem 1.25rem;
+  background:var(--navy); color:#FAF6EE; text-decoration:none;
+  font-weight:800; font-size:1.42rem; letter-spacing:-.01em; border-radius:1rem;
+  box-shadow:0 .3rem 0 rgba(24,39,71,.22);
+  -webkit-tap-highlight-color:transparent;
   transition:transform .12s ease, background .15s ease;
 }
-.pdf-btn .arr{font-weight:800; display:inline-block; margin-left:.05rem;}
+.pdf-btn .arr{display:inline-block; margin-left:.05rem;}
 .pdf-btn:active{transform:translateY(2px); box-shadow:0 .1rem 0 rgba(24,39,71,.22); background:#12203c;}
-.pdf-btn:focus-visible{outline:3px solid var(--mustard); outline-offset:2px;}
-.pdf-note{margin-top:.5rem; flex:none; text-align:center; font-weight:500; font-size:.77rem; line-height:1.4; color:var(--muted);}
-
+.pdf-btn:focus-visible{outline:3px solid var(--mustard); outline-offset:3px;}
+.hint{margin-top:1.15rem; font-weight:500; font-size:.98rem; line-height:1.6; color:var(--muted);}
+.cards-link{
+  display:inline-block; margin-top:1.7rem; padding:.55rem .95rem;
+  font-weight:700; font-size:.93rem; color:var(--navy); text-decoration:none;
+  border:1.5px solid var(--line); border-radius:99px; background:#FFFFFF;
+  -webkit-tap-highlight-color:transparent;
+}
+.cards-link:active{background:#F3ECE0;}
+.cards-link:focus-visible{outline:3px solid var(--mustard); outline-offset:2px;}
 </style>
 </head>
 <body>
+<script>window.location.replace('https://drive.google.com/file/d/1pGxTbwA30jks0GpQCEj8maVPSp-pEanQ/view?usp=drivesdk');</script>
+<main class="wrap">
+  <div class="kicker">ISSUE 04 · WINTER EDITION</div>
+  <h1>요즘의 어른 · 04호</h1>
+  <p class="sub">죽음, 기록, 장 건강, 그리고 미술관</p>
 
-<div class="app">
-  <header class="hdr">
-    <div class="hdr-title">요즘의 어른 <span class="sep">·</span> <span class="no">04호</span></div>
-    <div class="hdr-count" aria-live="polite"><span id="cur">01</span> <span class="tot">/ 05</span></div>
-  </header>
+  <a class="pdf-btn" href="https://drive.google.com/file/d/1pGxTbwA30jks0GpQCEj8maVPSp-pEanQ/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">
+    <span>전문 PDF 열기</span><span class="arr" aria-hidden="true">→</span>
+  </a>
+  <p class="hint">글자가 작으면 화면에 두 손가락을 대고 바깥으로 펼쳐 크게 확대해 보세요.</p>
 
-  <main class="stage">
-    <div class="track" id="track" aria-label="〈요즘의 어른〉 04호 카드 5장">
-
-      <!-- 01 · 표지 -->
-      <section class="slide" aria-label="1장. 표지">
-        <article class="card cover">
-          <div class="cov-band">
-            <span>ISSUE 04<span class="mid">•</span>WINTER EDITION</span>
-            <span>2026. 12. 28 (월)</span>
-          </div>
-
-          <h1 class="mast">요즘의 어른</h1>
-          <div class="tagline"><span class="tl-bar"></span>내 속도로 챙기는 건강·지혜·취향</div>
-
-          <div class="img-frame cov-img">
-            <img src="assets/01_cover.jpg" alt="눈 내리는 창가에서 차를 나누며 웃는 어른 두 사람" style="object-position:center 44%;">
-          </div>
-
-          <div class="cov-kicker">이번 호의 네 가지 이야기</div>
-          <div class="cov-line">죽음, 기록, 장 건강,<br>그리고 <em>미술관</em></div>
-
-          <div class="swipe-hint"><span>왼쪽으로 밀어서 넘겨 보세요</span><span class="arr" aria-hidden="true">→</span></div>
-        </article>
-      </section>
-
-      <!-- 02 · BOOK 01 -->
-      <section class="slide" aria-label="2장. 책 01 어떻게 죽을 것인가">
-        <article class="card">
-          <header class="card-top">
-            <span class="pill">BOOK 01</span>
-            <span class="top-title">죽음과 유한성</span>
-          </header>
-
-          <h2 class="book-title">어떻게 죽을 것인가</h2>
-          <div class="meta">아툴 가완디 지음 · 부키 · 2015</div>
-
-          <div class="img-frame">
-            <img src="assets/02_book_gawande.jpg" alt="따뜻한 창가 방에서 의사가 노인 곁에 앉아 차를 나누고 있다" style="object-position:center 36%;">
-          </div>
-
-          <div class="callout">
-            <div class="co-label">오늘의 한 문장</div>
-            <div class="co-text">끝을 정직하게 바라볼 때<br>오늘이 선명해집니다.</div>
-          </div>
-
-          <div class="sum-label">기억할 두 가지</div>
-          <div class="sum-row"><span class="sum-num">1</span><span class="sum-text">오래 사는 것보다, 내 삶의 주인이 되는 것.</span></div>
-          <div class="sum-row"><span class="sum-num">2</span><span class="sum-text">좋은 하루가 모여 좋은 마무리가 됩니다.</span></div>
-        </article>
-      </section>
-
-      <!-- 03 · BOOK 02 -->
-      <section class="slide" aria-label="3장. 책 02 연필로 쓰기">
-        <article class="card">
-          <header class="card-top">
-            <span class="pill">BOOK 02</span>
-            <span class="top-title">장문 사회·문화 에세이</span>
-          </header>
-
-          <h2 class="book-title">연필로 쓰기</h2>
-          <div class="meta">김훈 지음 · 문학동네 · 2019</div>
-
-          <div class="img-frame">
-            <img src="assets/03_book_kimhoon.jpg" alt="햇살 드는 책상 위에 원고지와 연필, 안경과 커피잔이 놓여 있다" style="object-position:center 52%;">
-          </div>
-
-          <div class="callout">
-            <div class="co-label">오늘의 한 문장</div>
-            <div class="co-text">손의 속도로 적을 때<br>생각이 단단해집니다.</div>
-          </div>
-
-          <div class="sum-label">기억할 두 가지</div>
-          <div class="sum-row"><span class="sum-num">1</span><span class="sum-text">김훈은 오늘도 연필로 원고지를 씁니다.</span></div>
-          <div class="sum-row"><span class="sum-num">2</span><span class="sum-text">‘필일신’, 날마다 새로워지는 하루입니다.</span></div>
-        </article>
-      </section>
-
-      <!-- 04 · 건강 -->
-      <section class="slide" aria-label="4장. 건강. 장-뇌 축">
-        <article class="card card-gut">
-          <header class="card-top">
-            <span class="pill">건강</span>
-            <span class="top-title">Harvard Health · 장-뇌 축</span>
-          </header>
-
-          <h2 class="art-title">장이 흔들리면 기분도 흔들린다</h2>
-
-          <div class="img-frame">
-            <img src="assets/04_gut_brain.jpg" alt="나물, 장아찌, 된장국, 잡곡밥이 정갈하게 차려진 한 상" style="object-position:center 50%;">
-          </div>
-
-          <div class="callout">
-            <div class="co-label">오늘의 한 문장</div>
-            <div class="co-text">기분과 잠이 흔들릴 때,<br>머리가 아니라 배부터<br>돌보세요.</div>
-          </div>
-
-          <div class="sum-label">오늘의 실천 두 가지</div>
-          <div class="p-row">
-            <span class="p-num">1</span>
-            <div class="p-body">
-              <div class="p-title">섬유질 반 줌 더</div>
-              <div class="p-desc">잡곡·채소·콩을 매끼 조금씩 챙깁니다.</div>
-            </div>
-          </div>
-          <div class="p-row">
-            <span class="p-num">2</span>
-            <div class="p-body">
-              <div class="p-title">발효식품 한 가지</div>
-              <div class="p-desc">김치·된장·요거트를 한 숟갈부터.</div>
-            </div>
-          </div>
-        </article>
-      </section>
-
-      <!-- 05 · 취향 · 마무리 -->
-      <section class="slide" aria-label="5장. 취향. 예술 감상 치유">
-        <article class="card">
-          <header class="card-top">
-            <span class="pill">취향 · 마무리</span>
-            <span class="top-title">WHO 예술 감상 치유</span>
-          </header>
-
-          <h2 class="art-title">미술관과 음악회가 약이 되는 이유</h2>
-          <div class="meta">WHO 유럽지역사무소 · 3,000여 편 연구 종합</div>
-
-          <div class="img-frame">
-            <img src="assets/05_art_museum.jpg" alt="미술관에서 한 남성이 화려한 색채의 추상화를 올려다보고 있다" style="object-position:center 54%;">
-          </div>
-
-          <div class="callout">
-            <div class="co-label">오늘의 한 문장</div>
-            <div class="co-text">미술관 한 바퀴가<br>약보다 깊게 스며듭니다.</div>
-          </div>
-
-          <a class="pdf-btn" href="https://drive.google.com/file/d/1pGxTbwA30jks0GpQCEj8maVPSp-pEanQ/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">
-            <span>전문 PDF 보기</span><span class="arr" aria-hidden="true">→</span>
-          </a>
-          <p class="pdf-note">PDF를 열면 10분 팟캐스트도 바로 들으실 수 있어요.</p>
-        </article>
-      </section>
-
-    </div>
-  </main>
-
-  <nav class="nav" aria-label="카드 넘기기">
-    <button class="nav-btn" id="prev" type="button" aria-label="이전 카드" disabled>
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg>
-    </button>
-    <div class="dots" id="dots">
-      <button class="dot-i" type="button" aria-label="1장 표지" aria-current="true"><span class="dot-v"></span></button>
-      <button class="dot-i" type="button" aria-label="2장 어떻게 죽을 것인가" aria-current="false"><span class="dot-v"></span></button>
-      <button class="dot-i" type="button" aria-label="3장 연필로 쓰기" aria-current="false"><span class="dot-v"></span></button>
-      <button class="dot-i" type="button" aria-label="4장 장-뇌 축" aria-current="false"><span class="dot-v"></span></button>
-      <button class="dot-i" type="button" aria-label="5장 미술관과 음악회" aria-current="false"><span class="dot-v"></span></button>
-    </div>
-    <button class="nav-btn" id="next" type="button" aria-label="다음 카드">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5.5 16 12l-6.5 6.5"/></svg>
-    </button>
-  </nav>
-</div>
-
-<script>
-(function(){
-  var track = document.getElementById('track');
-  var slides = Array.prototype.slice.call(track.children);
-  var dots = Array.prototype.slice.call(document.querySelectorAll('.dot-i'));
-  var curEl = document.getElementById('cur');
-  var prevBtn = document.getElementById('prev');
-  var nextBtn = document.getElementById('next');
-  var n = slides.length;
-  var cur = 0;
-
-  function pad(i){ return (i + 1 < 10 ? '0' : '') + (i + 1); }
-
-  function apply(i){
-    cur = Math.max(0, Math.min(n - 1, i));
-    curEl.textContent = pad(cur);
-    for (var k = 0; k < dots.length; k++) {
-      dots[k].setAttribute('aria-current', k === cur ? 'true' : 'false');
-    }
-    prevBtn.disabled = (cur === 0);
-    nextBtn.disabled = (cur === n - 1);
-  }
-
-  function pageWidth(){ return track.clientWidth || 1; }
-
-  var ticking = false;
-  track.addEventListener('scroll', function(){
-    if (ticking) return;
-    ticking = true;
-    window.requestAnimationFrame(function(){
-      ticking = false;
-      apply(Math.round(track.scrollLeft / pageWidth()));
-    });
-  }, {passive: true});
-
-  function goTo(i){
-    var left = Math.max(0, Math.min(n - 1, i)) * pageWidth();
-    if ('scrollBehavior' in document.documentElement.style) {
-      track.scrollTo({left: left, behavior: 'smooth'});
-    } else {
-      track.scrollLeft = left;
-    }
-  }
-
-  prevBtn.addEventListener('click', function(){ goTo(cur - 1); });
-  nextBtn.addEventListener('click', function(){ goTo(cur + 1); });
-
-  for (var k = 0; k < dots.length; k++) {
-    (function(idx){
-      dots[idx].addEventListener('click', function(){ goTo(idx); });
-    })(k);
-  }
-
-  document.addEventListener('keydown', function(e){
-    if (e.key === 'ArrowLeft') { e.preventDefault(); goTo(cur - 1); }
-    else if (e.key === 'ArrowRight') { e.preventDefault(); goTo(cur + 1); }
-  });
-
-  var lastW = pageWidth();
-  window.addEventListener('resize', function(){
-    var w = pageWidth();
-    if (w !== lastW) { lastW = w; track.scrollLeft = cur * w; }
-  });
-
-  apply(0);
-})();
-</script>
-
+  <a class="cards-link" href="https://nowadult.github.io/04/cards/">요약 카드 5장 보기 →</a>
+</main>
 </body>
 </html>
